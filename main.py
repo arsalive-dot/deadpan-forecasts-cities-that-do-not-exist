@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
-"""Deadpan Forecasts for Cities That Do Not Exist — make.fun entry.
+"""Deadpan Forecasts for Cities That Do Not Exist.
 
 Writes one absurd but believable weather line for an invented city to
-/output/entry.txt. Gate: UTF-8 text of 1 to 160 characters, not only
-whitespace. Deterministic: same bytes on every run.
+/output/entry.txt. Deterministic: the same entry on every run.
 """
-
 import os
 
 ENTRY = (
